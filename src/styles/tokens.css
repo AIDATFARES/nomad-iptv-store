@@ -1,0 +1,61 @@
+/* Nomad IPTV design tokens: deep wine page, mint main colour, rose accent, 10-14px corners, solid colours, no glows */
+:root {
+  --bg: #1c0b14;
+  --bg-2: #25101b;
+  --bg-3: #301525;
+  --panel: #2b1322;
+  --panel-2: #240f1b;
+  --field: #200d17;
+  --surface: #2b1322;
+  --surface-2: #381a2b;
+  --border: #4a2639;
+  --border-strong: #6d3b54;
+
+  --text: #f7edf0;
+  --text-2: #e1cdd5;
+  --muted: #bc9ca9;
+  --link: #6fe8c0;
+
+  --c1: #5fe0b4;
+  --c1-deep: #44c79b;
+  --c2: #e9a3ba;
+  --c2-ink: #f0b6c9;
+  --c3: #5fe0b4;
+  --c3-soft: rgba(95, 224, 180, 0.13);
+  --ink: #36101f;
+  --night: #14060d;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --wa-ink: #8ff0b6;
+  --danger: #ff9b92;
+  --warn: #f2c26b;
+
+  --grad: #5fe0b4;
+  --grad-warm: #e9a3ba;
+  --grad-text: #5fe0b4;
+  --grad-aurora: #25101b;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --glow: none;
+  --lift: 0 2px 8px rgba(0, 0, 0, 0.35);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 4px;
+  --r-sm: 8px;
+  --r: 10px;
+  --r-lg: 14px;
+  --r-pill: 999px;
+
+  --container: 1180px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: ease;
+  --ease-out: ease;
+  --dur: 0.3s;
+  --dur-fast: 0.15s;
+
+  color-scheme: dark;
+}
